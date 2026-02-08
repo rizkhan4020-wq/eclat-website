@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Éclat | Premium Women's Fashion Boutique</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👗</text></svg>">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>SHOP WITH AFTER PAY IN STORE AND ONLINE</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <!-- Logo -->
+                <div class="logo">
+                    <i class="fas fa-butterfly logo-icon"></i>
+                    <h1 class="logo-text">Éclat</h1>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search for dresses, tops, accessories...">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+
+                <!-- User Actions -->
+                <div class="user-actions">
+                    <a href="#" class="action-link">
+                        <i class="far fa-user"></i>
+                        <span class="action-text">Login</span>
+                    </a>
+                    <a href="#" class="action-link">
+                        <i class="far fa-heart"></i>
+                        <span class="action-text">Wishlist</span>
+                        <span class="wishlist-count">3</span>
+                    </a>
+                    <a href="#" class="action-link cart-link">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="action-text">Cart</span>
+                        <span class="cart-price">$0.00</span>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active">NEW</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">BEST SELLERS</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">
+                        TOPS <i class="fas fa-chevron-down dropdown-arrow"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#">Blouses</a>
+                        <a href="#">T-Shirts</a>
+                        <a href="#">Sweaters</a>
+                        <a href="#">Crop Tops</a>
+                        <a href="#">Tank Tops</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">
+                        BOTTOMS <i class="fas fa-chevron-down dropdown-arrow"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#">Jeans</a>
+                        <a href="#">Trousers</a>
+                        <a href="#">Skirts</a>
+                        <a href="#">Shorts</a>
+                        <a href="#">Leggings</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">
+                        DRESSES <i class="fas fa-chevron-down dropdown-arrow"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#">Evening Dresses</a>
+                        <a href="#">Casual Dresses</a>
+                        <a href="#">Summer Dresses</a>
+                        <a href="#">Maxi Dresses</a>
+                        <a href="#">Midi Dresses</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">
+                        OUTERWEAR <i class="fas fa-chevron-down dropdown-arrow"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#">Jackets</a>
+                        <a href="#">Coats</a>
+                        <a href="#">Blazers</a>
+                        <a href="#">Cardigans</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">
+                        ACCESSORIES <i class="fas fa-chevron-down dropdown-arrow"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#">Bags</a>
+                        <a href="#">Jewelry</a>
+                        <a href="#">Scarves</a>
+                        <a href="#">Belts</a>
+                        <a href="#">Hats</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">BRANDS</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">IN-STORE</a>
+                </li>
+                <li class="nav-item sale-item">
+                    <a href="#" class="nav-link sale-link">SALE</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-header">
+            <div class="logo">
+                <i class="fas fa-butterfly logo-icon"></i>
+                <h1 class="logo-text">Éclat</h1>
+            </div>
+            <button class="mobile-nav-close" id="mobileNavClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-menu">
+            <li><a href="#">NEW</a></li>
+            <li><a href="#">BEST SELLERS</a></li>
+            <li class="mobile-dropdown">
+                <a href="#">TOPS <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="#">Blouses</a></li>
+                    <li><a href="#">T-Shirts</a></li>
+                    <li><a href="#">Sweaters</a></li>
+                    <li><a href="#">Crop Tops</a></li>
+                    <li><a href="#">Tank Tops</a></li>
+                </ul>
+            </li>
+            <li class="mobile-dropdown">
+                <a href="#">BOTTOMS <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="#">Jeans</a></li>
+                    <li><a href="#">Trousers</a></li>
+                    <li><a href="#">Skirts</a></li>
+                    <li><a href="#">Shorts</a></li>
+                    <li><a href="#">Leggings</a></li>
+                </ul>
+            </li>
+            <li class="mobile-dropdown">
+                <a href="#">DRESSES <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="#">Evening Dresses</a></li>
+                    <li><a href="#">Casual Dresses</a></li>
+                    <li><a href="#">Summer Dresses</a></li>
+                    <li><a href="#">Maxi Dresses</a></li>
+                    <li><a href="#">Midi Dresses</a></li>
+                </ul>
+            </li>
+            <li class="mobile-dropdown">
+                <a href="#">OUTERWEAR <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="#">Jackets</a></li>
+                    <li><a href="#">Coats</a></li>
+                    <li><a href="#">Blazers</a></li>
+                    <li><a href="#">Cardigans</a></li>
+                </ul>
+            </li>
+            <li class="mobile-dropdown">
+                <a href="#">ACCESSORIES <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="#">Bags</a></li>
+                    <li><a href="#">Jewelry</a></li>
+                    <li><a href="#">Scarves</a></li>
+                    <li><a href="#">Belts</a></li>
+                    <li><a href="#">Hats</a></li>
+                </ul>
+            </li>
+            <li><a href="#">BRANDS</a></li>
+            <li><a href="#">IN-STORE</a></li>
+            <li class="sale-item"><a href="#">SALE</a></li>
+        </ul>
+        <div class="mobile-user-actions">
+            <a href="#"><i class="far fa-user"></i> Login / Sign Up</a>
+            <a href="#"><i class="far fa-heart"></i> Wishlist</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="swiper hero-swiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide hero-slide">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <h2 class="hero-title">Knitwear Autumn 2026</h2>
+                            <p class="hero-subtitle">Cozy Elegance Redefined</p>
+                            <div class="brands">
+                                <span>Grace+Co</span>
+                                <span>Zaket+Plover</span>
+                                <span>LD+Co</span>
+                                <span>Velvet+Wool</span>
+                            </div>
+                            <a href="#" class="btn-primary">Shop Collection</a>
+                        </div>
+                        <div class="hero-images">
+                            <div class="model-card">
+                                <div class="model-image model-1"></div>
+                                <div class="model-info">
+                                    <h4>Cable Knit Sweater</h4>
+                                    <p>$89.99</p>
+                                </div>
+                            </div>
+                            <div class="model-card">
+                                <div class="model-image model-2"></div>
+                                <div class="model-info">
+                                    <h4>Cashmere Cardigan</h4>
+                                    <p>$129.99</p>
+                                </div>
+                            </div>
+                            <div class="model-card">
+                                <div class="model-image model-3"></div>
+                                <div class="model-info">
+                                    <h4>Turtleneck Dress</h4>
+                                    <p>$109.99</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 2 -->
+                <div class="swiper-slide hero-slide slide-2">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <h2 class="hero-title">Evening Elegance</h2>
+                            <p class="hero-subtitle">Sparkle & Shine Collection</p>
+                            <div class="brands">
+                                <span>Silk+Stone</span>
+                                <span>Pearl+Rose</span>
+                                <span>Moonlight</span>
+                                <span>Velvet+Gold</span>
+                            </div>
+                            <a href="#" class="btn-primary">Discover</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 3 -->
+                <div class="swiper-slide hero-slide slide-3">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <h2 class="hero-title">Summer Breeze</h2>
+                            <p class="hero-subtitle">Light & Airy Essentials</p>
+                            <div class="brands">
+                                <span>Linen+Love</span>
+                                <span>Cotton+Cloud</span>
+                                <span>Sun+Silk</span>
+                                <span>Breeze</span>
+                            </div>
+                            <a href="#" class="btn-primary">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Add Pagination -->
+            <div class="swiper-pagination"></div>
+            <!-- Add Navigation -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+        
+        <!-- Mystery Discount Badge -->
+        <div class="mystery-badge">
+            <span>🎁</span>
+            <div class="badge-text">
+                <span class="badge-title">Unlock Mystery Discount</span>
+                <span class="badge-subtitle">Click to reveal</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Free Shipping</h3>
+                    <p>On orders over $100</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-undo-alt"></i>
+                    </div>
+                    <h3>Easy Returns</h3>
+                    <p>30-day return policy</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure Payment</h3>
+                    <p>100% secure checkout</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Gift Packaging</h3>
+                    <p>Free premium packaging</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section class="new-arrivals">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">New Arrivals</h2>
+                <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Silk Blouse">
+                        <div class="product-badges">
+                            <span class="badge-new">NEW</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="quick-view-btn">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Silk Satin Blouse</h3>
+                        <p class="product-brand">Grace+Co</p>
+                        <div class="product-price">
+                            <span class="current-price">$79.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background-color: #f8c8dc;"></span>
+                            <span class="color-dot" style="background-color: #ffffff;"></span>
+                            <span class="color-dot" style="background-color: #87ceeb;"></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Wide Leg Pants">
+                        <div class="product-badges">
+                            <span class="badge-new">NEW</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="quick-view-btn">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Linen Wide Leg Pants</h3>
+                        <p class="product-brand">Zaket+Plover</p>
+                        <div class="product-price">
+                            <span class="current-price">$89.99</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background-color: #f5f5dc;"></span>
+                            <span class="color-dot" style="background-color: #8b4513;"></span>
+                            <span class="color-dot" style="background-color: #556b2f;"></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Knit Dress">
+                        <div class="product-badges">
+                            <span class="badge-new">NEW</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="quick-view-btn">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Knit Midi Dress</h3>
+                        <p class="product-brand">LD+Co</p>
+                        <div class="product-price">
+                            <span class="current-price">$119.99</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background-color: #ffb6c1;"></span>
+                            <span class="color-dot" style="background-color: #d8bfd8;"></span>
+                            <span class="color-dot" style="background-color: #add8e6;"></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Leather Jacket">
+                        <div class="product-badges">
+                            <span class="badge-new">NEW</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="quick-view-btn">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Faux Leather Jacket</h3>
+                        <p class="product-brand">Velvet+Wool</p>
+                        <div class="product-price">
+                            <span class="current-price">$149.99</span>
+                            <span class="original-price">$199.99</span>
+                        </div>
+                        <div class="product-colors">
+                            <span class="color-dot" style="background-color: #000000;"></span>
+                            <span class="color-dot" style="background-color: #654321;"></span>
+                            <span class="color-dot" style="background-color: #2f4f4f;"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section class="best-sellers">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Best Sellers</h2>
+                <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cashmere Sweater">
+                        <div class="product-badges">
+                            <span class="badge-bestseller">BEST</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="quick-view-btn">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Cashmere Turtleneck</h3>
+                        <p class="product-brand">Grace+Co</p>
+                        <div class="product-price">
+                            <span class="current-price">$159.99</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(128)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Silk Skirt">
+                        <div class="product-badges">
+                            <span class="badge-bestseller">BEST</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="quick-view-btn">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Silk Midi Skirt</h3>
+                        <p class="product-brand">Zaket+Plover</p>
+                        <div class="product-price">
+                            <span class="current-price">$89.99</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(256)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 7 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1585487000160-6eb9ce6b5a74?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Wool Coat">
+                        <div class="product-badges">
+                            <span class="badge-bestseller">BEST</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="quick-view-btn">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Wool Blend Coat</h3>
+                        <p class="product-brand">LD+Co</p>
+                        <div class="product-price">
+                            <span class="current-price">$199.99</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(89)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Evening Dress">
+                        <div class="product-badges">
+                            <span class="badge-bestseller">BEST</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="quick-view-btn">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Evening Gown</h3>
+                        <p class="product-brand">Velvet+Wool</p>
+                        <div class="product-price">
+                            <span class="current-price">$249.99</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(342)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sale Banner -->
+    <section class="sale-banner">
+        <div class="container">
+            <div class="sale-content">
+                <h2 class="sale-title">End of Season Sale</h2>
+                <p class="sale-subtitle">Up to 60% off selected items</p>
+                <div class="sale-timer">
+                    <div class="timer-item">
+                        <span class="timer-number">02</span>
+                        <span class="timer-label">Days</span>
+                    </div>
+                    <div class="timer-item">
+                        <span class="timer-number">14</span>
+                        <span class="timer-label">Hours</span>
+                    </div>
+                    <div class="timer-item">
+                        <span class="timer-number">38</span>
+                        <span class="timer-label">Minutes</span>
+                    </div>
+                    <div class="timer-item">
+                        <span class="timer-number">22</span>
+                        <span class="timer-label">Seconds</span>
+                    </div>
+                </div>
+                <a href="#" class="btn-secondary">Shop Sale</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Join Our Fashion Circle</h2>
+                <p class="newsletter-subtitle">Subscribe to get exclusive offers, style tips, and first access to new collections</p>
+                <form class="newsletter-form">
+                    <div class="form-group">
+                        <input type="email" placeholder="Your email address" class="newsletter-input">
+                        <button type="submit" class="btn-primary">Subscribe</button>
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" id="newsletterConsent" checked>
+                        <label for="newsletterConsent">I agree to receive marketing emails from Éclat</label>
+                    </div>
+                </form>
+                <p class="newsletter-note">By subscribing, you agree to our Privacy Policy. Unsubscribe anytime.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-butterfly"></i>
+                        <h3>Éclat</h3>
+                    </div>
+                    <p class="footer-description">Premium women's fashion boutique offering timeless elegance and contemporary style since 2015.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                        <li><a href="#">Dresses</a></li>
+                        <li><a href="#">Tops</a></li>
+                        <li><a href="#">Bottoms</a></li>
+                        <li><a href="#">Outerwear</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Sale</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Information</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Store Locator</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Fashion Avenue, New York, NY 10001</p>
+                        <p><i class="fas fa-phone"></i> (212) 555-1234</p>
+                        <p><i class="fas fa-envelope"></i> hello@eclatfashion.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sat: 10am-8pm, Sun: 12pm-6pm</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                    <i class="fab fa-google-pay"></i>
+                </div>
+                <p class="copyright">&copy; 2024 Éclat Fashion Boutique. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="modal" id="quickViewModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <!-- Content will be dynamically inserted -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Mystery Discount Modal -->
+    <div class="modal" id="discountModal">
+        <div class="modal-content discount-modal">
+            <button class="modal-close" id="discountModalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <div class="discount-content">
+                    <div class="discount-icon">🎁</div>
+                    <h2>Congratulations!</h2>
+                    <p class="discount-message">You've unlocked a special discount</p>
+                    <div class="discount-code">
+                        <span>ECLAT25</span>
+                    </div>
+                    <p class="discount-details">Get 25% off your entire order. Valid for 24 hours.</p>
+                    <button class="btn-primary" id="copyDiscountCode">Copy Code</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
